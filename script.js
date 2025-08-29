@@ -65,7 +65,7 @@ const portfolioData = {
         },
         {
             "year": "2022 - ----",
-            "title": "B.S. in Computer Science",
+            "title": "B.S.C in Computer Science",
             "company": "Northern University of business and technology khulna",
             "details": "Ongoing with honors, focusing on web development and user experience design."
         }
