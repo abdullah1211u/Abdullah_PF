@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Abdullah | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <meta name="description" content="Personal portfolio of [Your Name], a Web Developer. Showcasing projects, skills, and experience.">
+    <meta name="keywords" content="portfolio, web developer, HTML, CSS, JavaScript, projects, skills">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+
+    <button id="theme-toggle" aria-label="Toggle dark and light theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <a href="#hero">Md Abdullah</a>
+        </div>
+        <ul class="navbar-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="name">Md Abdullah</span></h1>
+            <h2 id="typing-text"></h2>
+            <p class="tagline">Turning ideas into beautiful, functional websites.</p>
+            <div class="hero-buttons">
+    <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="https://wa.me/+8801868466674" target="_blank" class="btn btn-secondary">
+        <i class="fab fa-whatsapp"></i> Contact Me
+    </a>
+</div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="section-title">
+            <h2>About Me</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-photo">
+                <img src="pp2.JPG" alt="Your Profile Photo">
+            </div>
+            <div class="about-text">
+                <h3>A little bit about me...</h3>
+                <p>
+                    I'm a passionate and results-driven Web Developer with a knack for building clean, modern, and responsive web applications.
+                     With a strong foundation in HTML, CSS, and JavaScript. 
+                </p>
+                <br></br>
+                <a href="abd_cv.pdf" download class="btn btn-download">Download CV <i class="fas fa-download"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="section-title">
+            <h2>My Projects</h2>
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        </div>
+        <div class="projects-grid" id="projects-container">
+            </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="section-title">
+            <h2>My Skills</h2>
+        </div>
+        <div class="skills-grid" id="skills-container">
+            </div>
+    </section>
+
+    <section id="experience" class="experience-section">
+        <div class="section-title">
+            <h2>Experience & Education</h2>
+        </div>
+        <div class="timeline" id="timeline-container">
+            </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-form-container">
+                <p>Feel free to reach out to me for collaborations or just to say hello!</p>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-message"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
+            <div class="social-links">
+                <h3>Find me on social media:</h3>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/md-abdullah-739b15214?" target="_blank" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/abdullah1211u " target="_blank" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                    <a href="https://twitter.com/yourprofile" target="_blank" aria-label="Twitter Profile"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; <span id="current-year"></span> @Abdullah. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>
